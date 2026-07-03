@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ja">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>理解度チェック: レビュー投稿ボード</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <h1>理解度チェック: レビュー投稿ボード（第19〜23回）</h1>
+    <p>詳しい手順・各要件の目標は <code>README.md</code> を確認してください。<code>scripts/main.js</code> を編集して進めます。</p>
+
+    <section id="app">
+        <p>登録件数: <span id="review-count">0</span> 件</p>
+
+        <ul id="review-list"></ul>
+
+        <h2>レビューを投稿する</h2>
+        <form id="review-form">
+            <label>
+                お名前
+                <input type="text" id="name">
+            </label>
+            <label>
+                評価（1〜5）
+                <input type="number" id="rating" min="1" max="5">
+            </label>
+            <label>
+                コメント
+                <textarea id="comment" rows="3"></textarea>
+            </label>
+            <button type="submit">投稿する</button>
+        </form>
+        <p id="form-error" class="error"></p>
+    </section>
+
+    <script src="scripts/main.js"></script>
+</body>
+</html>

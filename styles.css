@@ -1,0 +1,27 @@
+body { font-family: system-ui, "Yu Gothic", "Meiryo", sans-serif; line-height: 1.7; margin: 2rem; color: #172033; }
+h1 { color: #123a70; border-bottom: 3px solid #2b7bbb; padding-bottom: 0.2em; }
+h2 { color: #174f86; }
+code { background: #f4f4f4; padding: 0.1rem 0.3rem; }
+button { font-size: 1rem; padding: 0.3rem 0.8rem; cursor: pointer; }
+.error { color: #b33a3a; }
+.success { color: #2f8a4b; }
+#app { margin-top: 1.5rem; }
+
+/* 課題で付け外しするクラス */
+.highlight { background: #fff3b0; font-weight: bold; padding: 0 0.2em; }
+.favorite { outline: 2px solid #f59e0b; }
+
+/* レビューカード */
+#review-list { list-style: none; padding: 0; }
+.review-card {
+    border: 1px solid #d5dae0; border-radius: 8px;
+    padding: 0.8rem 1rem; margin-bottom: 0.6rem;
+}
+.review-card .review-name { font-weight: bold; }
+.review-card .review-rating { color: #b8860b; }
+.review-card .review-comment { margin: 0.4rem 0; }
+.review-card button { font-size: 0.9rem; padding: 0.2rem 0.6rem; margin-right: 0.4rem; }
+
+/* フォーム */
+#review-form { display: flex; flex-direction: column; gap: 0.6rem; max-width: 24rem; }
+#review-form label { display: flex; flex-direction: column; gap: 0.2rem; }
